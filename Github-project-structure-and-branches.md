@@ -6,10 +6,10 @@
 Das ist das Hauptbranch und wird hauptsächlich nur für das Realease benutzt.
 
 ### Develop Branch 
-Auf diesem Branch werden Feature Branches entwickelt. Wenn genuge Features da sind, können wir develop Branch mit main Branch mergen, und somit eine neues Release
+Auf diesem Branch werden Feature Branches entwickelt. Wenn genuge Features da sind, können wir develop Branch mit main Branch mergen, und somit ein neues Release
 
 ### Feature Branch 
-ist auf dem develop Branch aufgebaut. Auf Feature Branch werden wir kleine Features erstellen. Ein Feature könnte z. B. "das Markieren von Lieferanten als inaktiv, wenn die Lieferanten mehr als 30% von Bestellungen spät liefern"sein.
+Ist auf dem develop Branch aufgebaut. Auf Feature Branch werden wir kleine Features erstellen. Ein Feature könnte z. B. "das Markieren von Lieferanten als inaktiv, wenn die Lieferanten mehr als 30% von Bestellungen spät liefern" sein.
 
 
 ## links:
