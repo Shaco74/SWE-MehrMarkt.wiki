@@ -12,6 +12,6 @@ Auf diesem Branch werden Feature Branches entwickelt. Wenn genuge Features da si
 ist auf dem develop Branch aufgebaut. Auf Feature Branch werden wir kleine Features erstellen. Ein Feature könnte z. B. "das Markieren von Lieferanten als inaktiv, wenn die Lieferanten mehr als 30% von Bestellungen spät liefern"sein.
 
 
-# links:
+## links:
 
 * <a href="https://www.youtube.com/watch?v=Uszj_k0DGsg" target="_blank">Git for proffesionals</a>
