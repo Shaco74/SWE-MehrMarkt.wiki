@@ -20,7 +20,7 @@ Spring framework transforms every Java class with a table in the database. for e
 
 
 
- creates a table in the database with its attributes as fields.
+ creates a table in the database with its attributes as columns.
 
 
 Now, we need to operate on these tables using CRUD operations (Create, read, update and delete) Example : create new product, get all products etc..
@@ -29,7 +29,7 @@ This can be done easily using JPA Repositories
     @Repository
     public interface ProductRepository extends JpaRepository<Product, Integer> {}
 
-JpaRepository has build-in methods like .save() .findAll() which will return/writes objects in the database, depending on the entity.
+JpaRepository has build-in methods like _.save()_ _.findAll()_ which will return/writes objects in the database, depending on the entity.
 
 
 ## How to interact with the front end?
@@ -40,13 +40,14 @@ The Frontend will send such requests to the Backend, the Backend should respond 
 
 For example:
 
-When the user clicks on Lieferanten, The Frontend sends a GET Request to the Backend. The Request will be sent to a specific path, let's say https://MehrMarkt.de/Lieferant/all
+When the user clicks on Lieferanten, The Frontend should send a GET Request to the Backend. The Request will be sent to a specific path, let's say https://MehrMarkt.de/Lieferant/all
 
 Spring Controller will recieve this request, and will use JpaRepository to send back all the Lieferanten.
 
 The spring controller looks like this:
 
-    @RestController("/Lieferant") // here we specify the path for the entity Lieferant
+    @RestController
+    @RequestMapping("/Lieferant") // here we specify the path for the entity Lieferant
     public class LieferantController {
 
         @Autowired
@@ -74,7 +75,7 @@ The Front end will then receive a JSON object (JavaScript Object Notation) that 
         }
     ]
 
-I used Postman to send this HTTP Requests, This is a screenshot of what was actually happening:
+I used Postman to send this HTTP Request, This is a screenshot of what was actually happening:
 
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/34665497/197364217-612fecbe-cb35-465d-bee5-6baabc58dc2c.png">
 
