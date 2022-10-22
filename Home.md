@@ -1,1 +1,1 @@
-Welcome to the SWE-MehrMarkt wiki!
+Willkommen zur B2-Software Wiki, hier findet ihr Informationen für die Entwicklung und mehr.
