@@ -1,4 +1,4 @@
-# Java spring boot and spring framework
+# Java spring framework
 
 
 ## Why spring framework?
