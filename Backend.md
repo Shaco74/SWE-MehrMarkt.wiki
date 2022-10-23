@@ -128,6 +128,6 @@ and if you go back to phpMyAdmin and opened the database test-mehrmarkt, you wil
 
 # Links
 
-* <a href="https://www.postman.com/downloads/" target="_blank">Download Postman</a>
+* <a target="_blank" href="https://www.postman.com/downloads/">Download Postman</a>
 
-* <a href="https://youtu.be/YVl6M5ztOu8" target="_blank">Spring basics (Video)</a>
+* <a target="_blank" href="https://youtu.be/YVl6M5ztOu8">Spring basics (Video)</a>
