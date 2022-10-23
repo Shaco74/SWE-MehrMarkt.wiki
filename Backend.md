@@ -10,6 +10,7 @@ Spring framework transforms every Java class with a table in the database. for e
     @Entity
     class Produkt {
         @Id
+        @GeneratedValue(strategy = GenerationType.IDENTITY)
         private int id;
         
         private string name; 
