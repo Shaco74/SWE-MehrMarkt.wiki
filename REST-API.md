@@ -72,6 +72,7 @@ Number | Method | URL | Description
 }
 ```
 * 2 Get:
+200 ok
 ```json
 [
     {
@@ -81,7 +82,7 @@ Number | Method | URL | Description
         "contact": "01526367384",
         "name": "Lieferando 2",
         "status": true
-    }
+    }, {...}
 ]
 ```
 
