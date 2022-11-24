@@ -88,7 +88,7 @@ Number | Method | URL | Description
 
 * 3 Post
 1. 200 ok same as 1
-2. 400 Bad request if there duplicates by EAN numbers, with a specific message: "Produkt Brot mit EAN  1323123123 existiert schon"
+2. 400 Bad request if there duplicates by EAN numbers, or if multiple ean inserted
 
 * 4 Put
 1. 200 ok same as 1
@@ -96,6 +96,7 @@ Number | Method | URL | Description
 3. 400 bad request if a product ean exists by another Lieferant or if multiple ean inserted
 
 
-
+ *All 200 ok Responses contain the requested/editied/created Body*
+ *All not 200 ok Responses contain a message descriping the error, for example "Produkt Brot mit EAN  1323123123 existiert schon" *
 
 
