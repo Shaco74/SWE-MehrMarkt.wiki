@@ -6,7 +6,7 @@
 2. install <a href="https://code.visualstudio.com/download">Visual studio Code<a/> 
 
 
-3. Pull the project from <a href="https://github.com/Shaco74/SWE-MehrMarkt.git">here<a/>
+3. Pull the project from <a href="https://github.com/Shaco74/SWE-MehrMarkt.git">here<a/> (make sure you are on the branch develop-feature-docker)
 
 4. in Visualstudio terminal, make sure you are in the main directory (that contains the docker-compose.yml file) and run:
 
