@@ -11,7 +11,7 @@
 4. in Visualstudio terminal, make sure you are in the main directory (that contains the docker-compose.yml file) and run:
 
 ```bash
-docker compose run --build
+docker compose up --build
 ```
 
 The project should now be running on your localhost
