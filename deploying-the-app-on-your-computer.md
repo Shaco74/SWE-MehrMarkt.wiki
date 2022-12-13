@@ -17,4 +17,4 @@ docker compose run --build
 The project should now be running on your localhost
 
 
-If a problem occurred during steps from 1 to 4 send me a <a href="https://telegram.me/tarmanau" target="_blank">message</a> 
+If a problem occurred during steps from 1 to 4 send me a <a href="https://telegram.me/majdbousaad" target="_blank">message</a> 
